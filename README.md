@@ -1,0 +1,2 @@
+# High-Throughput-Low-Latency-DA-FIR-Filter-with-Hybrid-Multiplier-Architecture
+"The High-Throughput, Low-Latency DA-FIR Filter with Hybrid Multiplier Architecture is designed to improve digital signal processing by using Distributed Arithmetic, an Approximate Karatsuba Multiplier, and a Variable-Length Carry Select Adder. It offers high speed, low delay, reduced power, and efficient hardware utilization
